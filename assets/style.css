@@ -1,0 +1,519 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.pt-sm {
+  padding-block-start: 0;
+}
+
+.pb-sm {
+  padding-block-end: 0;
+}
+
+.py-sm {
+  padding-block-start: 0;
+  padding-block-end: 0;
+}
+
+.pl-sm {
+  padding-inline-start: 0;
+}
+
+.pr-sm {
+  padding-inline-end: 0;
+}
+
+.px-sm {
+  padding-inline-start: 0;
+  padding-inline-end: 0;
+}
+
+.p-sm {
+  padding: 0;
+}
+
+.pt-normal {
+  padding-block-start: 0.5em;
+}
+
+.pb-normal {
+  padding-block-end: 0.5em;
+}
+
+.py-normal {
+  padding-block-start: 0.5em;
+  padding-block-end: 0.5em;
+}
+
+.pl-normal {
+  padding-inline-start: 0.5em;
+}
+
+.pr-normal {
+  padding-inline-end: 0.5em;
+}
+
+.px-normal {
+  padding-inline-start: 0.5em;
+  padding-inline-end: 0.5em;
+}
+
+.p-normal {
+  padding: 0.5em;
+}
+
+.pt-md {
+  padding-block-start: 1em;
+}
+
+.pb-md {
+  padding-block-end: 1em;
+}
+
+.py-md {
+  padding-block-start: 1em;
+  padding-block-end: 1em;
+}
+
+.pl-md {
+  padding-inline-start: 1em;
+}
+
+.pr-md {
+  padding-inline-end: 1em;
+}
+
+.px-md {
+  padding-inline-start: 1em;
+  padding-inline-end: 1em;
+}
+
+.p-md {
+  padding: 1em;
+}
+
+.pt-lg {
+  padding-block-start: 1.5em;
+}
+
+.pb-lg {
+  padding-block-end: 1.5em;
+}
+
+.py-lg {
+  padding-block-start: 1.5em;
+  padding-block-end: 1.5em;
+}
+
+.pl-lg {
+  padding-inline-start: 1.5em;
+}
+
+.pr-lg {
+  padding-inline-end: 1.5em;
+}
+
+.px-lg {
+  padding-inline-start: 1.5em;
+  padding-inline-end: 1.5em;
+}
+
+.p-lg {
+  padding: 1.5em;
+}
+
+.pt-xl {
+  padding-block-start: 2em;
+}
+
+.pb-xl {
+  padding-block-end: 2em;
+}
+
+.py-xl {
+  padding-block-start: 2em;
+  padding-block-end: 2em;
+}
+
+.pl-xl {
+  padding-inline-start: 2em;
+}
+
+.pr-xl {
+  padding-inline-end: 2em;
+}
+
+.px-xl {
+  padding-inline-start: 2em;
+  padding-inline-end: 2em;
+}
+
+.p-xl {
+  padding: 2em;
+}
+
+.pt-xxl {
+  padding-block-start: 3em;
+}
+
+.pb-xxl {
+  padding-block-end: 3em;
+}
+
+.py-xxl {
+  padding-block-start: 3em;
+  padding-block-end: 3em;
+}
+
+.pl-xxl {
+  padding-inline-start: 3em;
+}
+
+.pr-xxl {
+  padding-inline-end: 3em;
+}
+
+.px-xxl {
+  padding-inline-start: 3em;
+  padding-inline-end: 3em;
+}
+
+.p-xxl {
+  padding: 3em;
+}
+
+.mt-sm {
+  padding-block-start: 0;
+}
+
+.mb-sm {
+  padding-block-end: 0;
+}
+
+.my-sm {
+  padding-block-start: 0;
+  padding-block-end: 0;
+}
+
+.ml-sm {
+  padding-inline-start: 0;
+}
+
+.mr-sm {
+  padding-inline-end: 0;
+}
+
+.mx-sm {
+  padding-inline-start: 0;
+  padding-inline-end: 0;
+}
+
+.mt-normal {
+  padding-block-start: 0.5em;
+}
+
+.mb-normal {
+  padding-block-end: 0.5em;
+}
+
+.my-normal {
+  padding-block-start: 0.5em;
+  padding-block-end: 0.5em;
+}
+
+.ml-normal {
+  padding-inline-start: 0.5em;
+}
+
+.mr-normal {
+  padding-inline-end: 0.5em;
+}
+
+.mx-normal {
+  padding-inline-start: 0.5em;
+  padding-inline-end: 0.5em;
+}
+
+.mt-md {
+  padding-block-start: 1em;
+}
+
+.mb-md {
+  padding-block-end: 1em;
+}
+
+.my-md {
+  padding-block-start: 1em;
+  padding-block-end: 1em;
+}
+
+.ml-md {
+  padding-inline-start: 1em;
+}
+
+.mr-md {
+  padding-inline-end: 1em;
+}
+
+.mx-md {
+  padding-inline-start: 1em;
+  padding-inline-end: 1em;
+}
+
+.mt-lg {
+  padding-block-start: 1.5em;
+}
+
+.mb-lg {
+  padding-block-end: 1.5em;
+}
+
+.my-lg {
+  padding-block-start: 1.5em;
+  padding-block-end: 1.5em;
+}
+
+.ml-lg {
+  padding-inline-start: 1.5em;
+}
+
+.mr-lg {
+  padding-inline-end: 1.5em;
+}
+
+.mx-lg {
+  padding-inline-start: 1.5em;
+  padding-inline-end: 1.5em;
+}
+
+.mt-xl {
+  padding-block-start: 2em;
+}
+
+.mb-xl {
+  padding-block-end: 2em;
+}
+
+.my-xl {
+  padding-block-start: 2em;
+  padding-block-end: 2em;
+}
+
+.ml-xl {
+  padding-inline-start: 2em;
+}
+
+.mr-xl {
+  padding-inline-end: 2em;
+}
+
+.mx-xl {
+  padding-inline-start: 2em;
+  padding-inline-end: 2em;
+}
+
+.mt-xxl {
+  padding-block-start: 3em;
+}
+
+.mb-xxl {
+  padding-block-end: 3em;
+}
+
+.my-xxl {
+  padding-block-start: 3em;
+  padding-block-end: 3em;
+}
+
+.ml-xxl {
+  padding-inline-start: 3em;
+}
+
+.mr-xxl {
+  padding-inline-end: 3em;
+}
+
+.mx-xxl {
+  padding-inline-start: 3em;
+  padding-inline-end: 3em;
+}
+
+.text-sm {
+  font-size: 12px;
+}
+
+.text-md {
+  font-size: 16px;
+}
+
+.text-lg {
+  font-size: 20px;
+}
+
+.text-xl {
+  font-size: 24px;
+}
+
+#topbar {
+  background-color: #640fe5;
+}
+#topbar nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+}
+#topbar nav ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#topbar nav ul li {
+  color: white;
+  width: 80px;
+}
+
+#logo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  width: 80px;
+  height: 100%;
+  padding-block-end: 3em;
+  padding-inline-start: 3em;
+}
+#logo span {
+  font-weight: bold;
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,47 @@
+@import"./partial/reset";
+@import"./partial/spacing";
+@import"./partial/color";
+@import"./partial/font";
+@import"./partial/mixin";
+@import"./partial/button";
+@import"./partial/animation";
+
+#topbar {
+    @include bg($grape);
+
+    nav {
+        @include d-flex;
+        @include container;
+
+        ul {
+
+            @include d-flex;
+
+            li {
+                color: white;
+                width: 80px;
+            }
+        }
+    }
+}
+
+#logo {
+    @include d-flex-start;
+    width: 80px;
+    height: 100%;
+    @include pb(xxl);
+    @include ml(xxl);
+
+    span {
+        font-weight: bold;
+        @include text-md
+    }
+}
+
+#hero {
+    @include main-container;
+
+    h1 {
+        @include title-big;
+    }
+}

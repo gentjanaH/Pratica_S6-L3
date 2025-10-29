@@ -1,0 +1,97 @@
+$padding: (
+    sm:0,
+    normal:0.5em,
+    md:1em,
+    lg:1.5em,
+    xl:2em,
+    xxl:3em,
+
+);
+
+@each $key, $value in $padding {
+
+    //block padding
+    .pt-#{$key} {
+        padding-block-start: $value;
+    }
+
+    .pb-#{$key} {
+        padding-block-end: $value;
+    }
+
+    .py-#{$key} {
+        padding-block-start: $value;
+        padding-block-end: $value;
+    }
+
+    //inline padding
+    .pl-#{$key} {
+        padding-inline-start: $value;
+    }
+
+    .pr-#{$key} {
+        padding-inline-end: $value;
+    }
+
+    .px-#{$key} {
+        padding-inline-start: $value;
+        padding-inline-end: $value;
+    }
+
+    .p-#{$key} {
+        padding: $value;
+    }
+}
+
+
+//MARGIN
+$margin: (
+    sm:0,
+    normal:0.5em,
+    md:1em,
+    lg:1.5em,
+    xl:2em,
+    xxl:3em,
+
+);
+
+@each $key, $value in $margin {
+
+    //block padding
+    .mt-#{$key} {
+        padding-block-start: $value;
+    }
+
+    .mb-#{$key} {
+        padding-block-end: $value;
+    }
+
+    .my-#{$key} {
+        padding-block-start: $value;
+        padding-block-end: $value;
+    }
+
+    //inline padding
+    .ml-#{$key} {
+        padding-inline-start: $value;
+    }
+
+    .mr-#{$key} {
+        padding-inline-end: $value;
+    }
+
+    .mx-#{$key} {
+        padding-inline-start: $value;
+        padding-inline-end: $value;
+    }
+}
+
+@mixin container {
+    width: 100%;
+    height: 100px;
+}
+
+@mixin main-container {
+    width: 100%;
+    height: auto;
+}

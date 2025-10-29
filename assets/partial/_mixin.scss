@@ -1,0 +1,253 @@
+//font per tutto il body
+
+@mixin font-1 {
+    family: $font-arial;
+    size: $text-sm;
+    line-height: 1.6;
+}
+
+@mixin font-2 {
+    family: $font-arial;
+    size: $text-md;
+    line-height: 1.75;
+}
+
+// POSITION
+
+@mixin d-flex () {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@mixin d-flex-around () {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+@mixin d-flex-start () {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+
+
+@mixin bg($color) {
+    background-color: $color;
+
+}
+
+// BLOCK PADDING
+@mixin pt($size) {
+    @if $size ==sm {
+        padding-block-start: 0;
+    }
+
+    @else if $size ==normal {
+        padding-block-start: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-block-start: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-block-start: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-block-start: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-block-start: 3em;
+    }
+}
+
+
+@mixin pb($size) {
+    @if $size ==sm {
+        padding-block-end: 0;
+    }
+
+    @else if $size ==normal {
+        padding-block-end: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-block-end: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-block-end: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-block-end: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-block-end: 3em;
+    }
+}
+
+// LINE PADDING
+@mixin pl($size) {
+    @if $size ==sm {
+        padding-inline-start: 0;
+    }
+
+    @else if $size ==normal {
+        padding-inline-start: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-inline-start: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-inline-start: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-inline-start: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-inline-start: 3em;
+    }
+}
+
+@mixin pr($size) {
+    @if $size ==sm {
+        padding-inline-end: 0;
+    }
+
+    @else if $size ==normal {
+        padding-inline-end: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-inline-end: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-inline-end: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-inline-end: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-inline-end: 3em;
+    }
+}
+
+// BLOCK MARGIN
+@mixin mt($size) {
+    @if $size ==sm {
+        padding-block-start: 0;
+    }
+
+    @else if $size ==normal {
+        padding-block-start: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-block-start: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-block-start: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-block-start: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-block-start: 3em;
+    }
+}
+
+@mixin mb($size) {
+    @if $size ==sm {
+        padding-block-end: 0;
+    }
+
+    @else if $size ==normal {
+        padding-block-end: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-block-end: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-block-end: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-block-end: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-block-end: 3em;
+    }
+}
+
+// INLINE MARGIN
+@mixin ml($size) {
+    @if $size ==sm {
+        padding-inline-start: 0;
+    }
+
+    @else if $size ==normal {
+        padding-inline-start: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-inline-start: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-inline-start: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-inline-start: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-inline-start: 3em;
+    }
+}
+
+@mixin mr($size) {
+    @if $size ==sm {
+        padding-inline-start: 0;
+    }
+
+    @else if $size ==normal {
+        padding-inline-start: 0.5em;
+    }
+
+    @else if $size ==md {
+        padding-inline-start: 1em;
+    }
+
+    @else if $size ==lg {
+        padding-inline-start: 1.5em;
+    }
+
+    @else if $size ==xl {
+        padding-inline-start: 2em;
+    }
+
+    @else if $size ==xxl {
+        padding-inline-start: 3em;
+    }
+}

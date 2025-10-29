@@ -1,0 +1,24 @@
+@mixin btn {
+    padding: $px-md $py-md;
+    margin: $mx-md $my-md;
+    font-size: $text-sm;
+}
+
+//bootone blu
+@mixin btn-night {
+    padding: $px-md $py-md;
+    margin: $mx-md $my-md;
+    color: &night;
+}
+
+@mixin btn-pumpkin {
+    padding: $px-md $py-md;
+    margin: $mx-md $my-md;
+    color: $pumpkin
+}
+
+@mixin btn-grass {
+    padding: $px-md $py-md;
+    margin: $mx-md $my-md;
+    color: $grass;
+}
